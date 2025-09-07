@@ -1,0 +1,6 @@
+flask
+pymupdf
+sentence-transformers
+onnxruntime
+chromadb
+llama-cpp-python

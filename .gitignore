@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Virtual environment
+.venv/
+env/
+
+# Logs
+*.log
+
+# Local data
+db/
+uploads/
+models/*.gguf
+
+# System files
+.DS_Store
+Thumbs.db

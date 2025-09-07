@@ -1,0 +1,140 @@
+/* static/style.css */
+:root{
+  --bg: #f5f7fb;
+  --card: #ffffff;
+  --accent: #0066ff;
+  --muted: #666;
+  --user: #007bff;
+  --bot: #f1f3f5;
+  --radius: 12px;
+}
+
+*{box-sizing:border-box}
+body{
+  font-family: Inter, Arial, Helvetica, sans-serif;
+  background: var(--bg);
+  margin:0;
+  padding:24px;
+  color: #111;
+}
+
+.container{
+  max-width:900px;
+  margin:0 auto;
+}
+
+header{
+  text-align:center;
+  margin-bottom:16px;
+}
+
+h1{margin:0 0 6px}
+.subtitle{margin:0;color:var(--muted)}
+
+.upload-row{
+  display:flex;
+  gap:12px;
+  align-items:center;
+  justify-content:center;
+  margin-bottom:12px;
+}
+
+.upload-form input[type=file]{
+  padding:6px;
+}
+
+.upload-form button{
+  padding:8px 12px;
+  border-radius:8px;
+  border: none;
+  background: var(--accent);
+  color:#fff;
+  cursor:pointer;
+}
+
+.small{font-size:0.9rem}
+.muted{color:var(--muted)}
+
+.chat-container{
+  background: var(--card);
+  border-radius: var(--radius);
+  padding:12px;
+  box-shadow: 0 6px 18px rgba(12,20,40,0.06);
+  margin-bottom:12px;
+  height:480px;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+}
+
+.chat-box{
+  flex:1;
+  overflow-y:auto;
+  padding:10px;
+}
+
+/* message bubbles */
+.msg{
+  max-width:78%;
+  margin:8px 0;
+  padding:10px 12px;
+  border-radius:10px;
+  line-height:1.4;
+  word-wrap: break-word;
+}
+
+.msg.user{
+  margin-left:auto;
+  background: linear-gradient(180deg, var(--user), #0057e6);
+  color:#fff;
+  border-bottom-right-radius:4px;
+}
+
+.msg.bot{
+  margin-right:auto;
+  background: var(--bot);
+  color:#111;
+  border-bottom-left-radius:4px;
+}
+
+/* question input row */
+.ask-form{
+  display:flex;
+  gap:8px;
+  margin-top:10px;
+}
+
+.ask-form input[type=text]{
+  flex:1;
+  padding:10px 12px;
+  border-radius:10px;
+  border:1px solid #dcdcdc;
+}
+
+.ask-form button{
+  padding:10px 14px;
+  border-radius:10px;
+  border:none;
+  background:var(--accent);
+  color:#fff;
+  cursor:pointer;
+}
+
+.controls{
+  margin-top:8px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.link{
+  background:none;
+  border:none;
+  color:var(--accent);
+  cursor:pointer;
+  font-size:0.95rem;
+  text-decoration:underline;
+  padding:6px;
+}
+
+footer{margin-top:14px;text-align:center;color:var(--muted);font-size:0.9rem}

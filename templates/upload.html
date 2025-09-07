@@ -1,0 +1,46 @@
+<!-- templates/upload.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pi Document Chatbot</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>📚 Pi Document Chatbot</h1>
+      <p class="subtitle">Upload PDFs and ask questions — runs locally on your Raspberry Pi.</p>
+    </header>
+
+    <section class="upload-row">
+      <form id="upload-form" class="upload-form">
+        <input id="pdf-input" type="file" name="pdf" accept=".pdf" required>
+        <button id="upload-btn" type="submit">Upload & Ingest</button>
+      </form>
+      <div id="upload-status" class="small muted"></div>
+    </section>
+
+    <section id="chat-container" class="chat-container">
+      <div id="chat-box" class="chat-box" aria-live="polite"></div>
+    </section>
+
+    <form id="ask-form" class="ask-form">
+      <input id="question-input" name="question" type="text" placeholder="Ask a question about uploaded PDFs..." autocomplete="off" required>
+      <button id="ask-btn" type="submit">Ask</button>
+    </form>
+
+    <div class="controls">
+      <button id="clear-history" type="button" class="link">Clear history</button>
+      <span id="status" class="muted"></span>
+    </div>
+
+    <footer>
+      <small>Local only — model runs on this Raspberry Pi. UI built for quick demos & resume screenshots.</small>
+    </footer>
+  </div>
+
+  <script src="{{ url_for('static', filename='chat.js') }}"></script>
+</body>
+</html>
